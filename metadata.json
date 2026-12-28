@@ -1,0 +1,6 @@
+{
+  "name": "أسعار الذهب والعملات السعودية | Saudi Gold & Currency",
+  "description": "تطبيق احترافي لمتابعة أسعار الذهب والعملات مقابل الريال السعودي في المملكة العربية السعودية لحظة بلحظة مع حاسبة الذهب ومحول العملات.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

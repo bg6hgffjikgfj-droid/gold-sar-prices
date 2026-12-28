@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>أسعار الذهب والعملات السعودية | Saudi Gold & Currency</title>
+    <meta name="description" content="متابعة حية ومباشرة لأسعار الذهب بجميع الأعيرة والعملات العالمية والعربية مقابل الريال السعودي في المملكة العربية السعودية." />
+    <meta property="og:title" content="أسعار الذهب والعملات السعودية | Saudi Gold & Currency" />
+    <meta property="og:description" content="متابعة حية ومباشرة لأسعار الذهب والعملات مقابل الريال السعودي مع حاسبة الذهب ومحول العملات." />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#093326" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="ذهب وعملات" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <link rel="icon" type="image/png" sizes="192x192" href="/pwa-192x192.png" />
+    <link rel="icon" type="image/png" sizes="512x512" href="/pwa-512x512.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;600;700;800&family=IBM+Plex+Mono:wght@500;600;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      #app-splash {
+        position: fixed;
+        inset: 0;
+        z-index: 9999;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        background: radial-gradient(circle at top, #0d4735 0%, #093326 48%, #061812 100%);
+        color: #ffffff;
+        transition: opacity 0.35s ease, visibility 0.35s ease;
+      }
+      #app-splash.splash-hidden {
+        opacity: 0;
+        visibility: hidden;
+        pointer-events: none;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="app-splash" aria-hidden="true">
+      <svg
+        width="88"
+        height="88"
+        viewBox="0 0 64 64"
+        fill="none"
+        xmlns="http://www.w3.org/2000/svg"
+        style="border-radius: 22px; box-shadow: 0 12px 32px rgba(0,0,0,0.35); flex-shrink: 0;"
+      >
+        <rect width="64" height="64" rx="16" fill="#093326" />
+        <rect x="1.25" y="1.25" width="61.5" height="61.5" rx="14.75" stroke="#C59B27" stroke-opacity="0.55" stroke-width="1.5" />
+        <defs>
+          <linearGradient id="splashGoldGrad" x1="12" y1="12" x2="52" y2="52" gradientUnits="userSpaceOnUse">
+            <stop offset="0%" stop-color="#F6E297" />
+            <stop offset="52%" stop-color="#D4AF37" />
+            <stop offset="100%" stop-color="#9A721C" />
+          </linearGradient>
+        </defs>
+        <path
+          d="M35 12C23.4 12 14 21.4 14 33C14 44.6 23.4 54 35 54C28.2 51.6 23.2 45 23.2 33C23.2 21 28.2 14.4 35 12Z"
+          stroke="url(#splashGoldGrad)"
+          stroke-width="2.4"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        />
+        <path d="M26.5 21.5L34 18L43.5 37.5L36 41L26.5 21.5Z" fill="url(#splashGoldGrad)" />
+        <circle cx="43.5" cy="27.5" r="8.5" fill="#093326" stroke="url(#splashGoldGrad)" stroke-width="2.2" />
+        <path
+          d="M45.7 24.8C44.8 24.1 43.7 23.9 42.6 24.3C41.3 24.8 40.5 26 40.5 27.5C40.5 29 41.3 30.2 42.6 30.7C43.7 31.1 44.8 30.9 45.7 30.2M43.5 22.7V24.1M43.5 30.9V32.3"
+          stroke="url(#splashGoldGrad)"
+          stroke-width="1.8"
+          stroke-linecap="round"
+        />
+      </svg>
+      <p style="margin: 18px 0 4px; font-family: 'Cairo', system-ui, sans-serif; font-size: 20px; font-weight: 800; color: #ffffff;">
+        أسعار الذهب والعملات السعودية
+      </p>
+      <p style="margin: 0; font-family: 'IBM Plex Mono', monospace; font-size: 12px; color: #e5c158; letter-spacing: 0.04em;">
+        Saudi Gold &amp; Currency
+      </p>
+    </div>
+    <script>
+      (function () {
+        var hidden = false;
+        window.__hideAppSplash = function () {
+          if (hidden) return;
+          hidden = true;
+          var el = document.getElementById('app-splash');
+          if (!el) return;
+          el.classList.add('splash-hidden');
+          setTimeout(function () {
+            if (el && el.parentNode) el.parentNode.removeChild(el);
+          }, 400);
+        };
+        /* ضمان عدم تعليق شاشة البداية لأكثر من 1.8 ثانية تحت أي ظرف */
+        setTimeout(window.__hideAppSplash, 1800);
+      })();
+    </script>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
+

@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: saudi-gold-currency-api
+    runtime: node
+    plan: free
+    buildCommand: npm install --include=dev && npm run build
+    startCommand: npm start
+    healthCheckPath: /api/health
+    autoDeploy: true
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: EXCHANGE_RATE_API_KEY
+        sync: false
+      - key: GOLD_API_KEY
+        sync: false
